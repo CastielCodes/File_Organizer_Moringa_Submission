@@ -1,0 +1,14 @@
+[x] 1. Decide the project idea and scope
+[x] 2. Create the initial project files (`README.md`, `main.py`, `TODO`)
+[x] 3. Choose a cleaner package structure for the project
+[x] 4. Add starter code for the CLI, services, rules, utils, and models
+[x] 5. Confirm the Python version and create a virtual environment
+[x] 6. Practice running the CLI on a sample folder
+[x] 7. Add more file categories or filename-based rules
+[x] 8. Improve error messages and user feedback in the CLI
+[x] 9. Add automated tests for the organizer service
+[x] 10. Add a configuration file or settings module for custom rules
+[ ] 11. Update the README with examples and sample output
+[ ] 12. Test edge cases like duplicate filenames and permission errors
+[ ] 13. Submit or publish the project
+
